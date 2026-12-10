@@ -1,7 +1,15 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  async rewrites() {
+    return [{ source: "/branding/bruna-camargo", destination: "/branding/bruna-camargo.html" }];
+  },
+  async headers() {
+    return [{
+      source: "/branding/:path*",
+      headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow, noarchive" }],
+    }];
+  },
 };
 
 export default nextConfig;
