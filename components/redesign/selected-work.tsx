@@ -64,7 +64,7 @@ export function SelectedWork({ locale = 'pt-BR' }: { locale?: SiteLocale } = {})
       title: [t("Estratégia jurídica,", "Legal strategy,"), t("presença à altura.", "matching presence.")],
       description: t("Direção visual, desenvolvimento web e performance validada em produção para um escritório de advocacia empresarial.", "Visual direction, web development and production-validated performance for a business law firm."),
       tags: [t("JURÍDICO", "LEGAL"), 'B2B', t("DESENVOLVIMENTO WEB", "WEB DEVELOPMENT"), t("SEO TÉCNICO", "TECHNICAL SEO")],
-      image: '/work/ekc/hero-compact.webp',
+      image: '/work/ekc/desk-home.webp',
       alt: t("Captura real da página inicial do site da El Kadri e Campos Advogados em desktop.", "Actual screenshot of the El Kadri e Campos Advogados website homepage on desktop."),
       href: '/pt/work/ekc',
     },
@@ -140,14 +140,14 @@ export function SelectedWork({ locale = 'pt-BR' }: { locale?: SiteLocale } = {})
                         <p className="text-2xl font-semibold leading-tight">{t("Operação conectada, de ponta a ponta.", "Connected operations, end to end.")}</p>
                       </div>
                     ) : project.number === '06' ? (
-                      <div className="selected-case-image-media absolute inset-0 flex items-center justify-center bg-ink p-8 md:p-12">
+                      <div className="selected-case-image-media absolute inset-0 flex items-center justify-center bg-[#141B1F] p-6 md:p-10">
                         <Image
                           src={project.image}
                           alt={project.alt}
-                          width={698}
-                          height={868}
-                          sizes="(max-width: 768px) 90vw, 36vw"
-                          className="h-auto max-h-full w-auto max-w-full shadow-2xl ring-1 ring-white/10"
+                          width={2400}
+                          height={1500}
+                          sizes="(max-width: 768px) 90vw, 40vw"
+                          className="h-auto w-full rounded-[4px] shadow-2xl ring-1 ring-white/10"
                         />
                       </div>
                     ) : project.number === '03' ? (
