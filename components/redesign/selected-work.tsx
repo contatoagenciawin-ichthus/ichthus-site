@@ -58,6 +58,16 @@ export function SelectedWork({ locale = 'pt-BR' }: { locale?: SiteLocale } = {})
       alt: t("Imagem editorial ilustrativa de um técnico de climatização em uma casa contemporânea.", "Illustrative editorial image of an HVAC technician in a contemporary home."),
       href: '/pt/work/la-marcia',
     },
+    {
+      number: '06',
+      client: 'El Kadri e Campos Advogados',
+      title: [t("Estratégia jurídica,", "Legal strategy,"), t("presença à altura.", "matching presence.")],
+      description: t("Direção visual, desenvolvimento web e performance validada em produção para um escritório de advocacia empresarial.", "Visual direction, web development and production-validated performance for a business law firm."),
+      tags: [t("JURÍDICO", "LEGAL"), 'B2B', t("DESENVOLVIMENTO WEB", "WEB DEVELOPMENT"), t("SEO TÉCNICO", "TECHNICAL SEO")],
+      image: '/work/ekc/desk-home.webp',
+      alt: t("Captura real da página inicial do site da El Kadri e Campos Advogados em desktop.", "Actual screenshot of the El Kadri e Campos Advogados website homepage on desktop."),
+      href: '/pt/work/ekc',
+    },
   ]
   return (
     <section id="projetos" aria-labelledby="selected-work-title" data-cursor-surface="light" className="bg-paper py-[clamp(96px,12vw,180px)] text-ink">
@@ -128,6 +138,17 @@ export function SelectedWork({ locale = 'pt-BR' }: { locale?: SiteLocale } = {})
                           ))}
                         </div>
                         <p className="text-2xl font-semibold leading-tight">{t("Operação conectada, de ponta a ponta.", "Connected operations, end to end.")}</p>
+                      </div>
+                    ) : project.number === '06' ? (
+                      <div className="selected-case-image-media absolute inset-0 flex items-center justify-center bg-[#141B1F] p-6 md:p-10">
+                        <Image
+                          src={project.image}
+                          alt={project.alt}
+                          width={2400}
+                          height={1500}
+                          sizes="(max-width: 768px) 90vw, 40vw"
+                          className="h-auto w-full rounded-[4px] shadow-2xl ring-1 ring-white/10"
+                        />
                       </div>
                     ) : project.number === '03' ? (
                       <img src={project.image} alt={project.alt} loading="lazy" decoding="async" className="selected-case-image-media absolute inset-0 h-full w-full object-cover" />

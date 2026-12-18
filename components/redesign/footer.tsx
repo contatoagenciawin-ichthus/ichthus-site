@@ -2,15 +2,15 @@ import { Marquee } from '@/components/redesign/ui/marquee'
 import { getTranslator, type SiteLocale } from '@/lib/site-locale'
 
 
-export function Footer({ locale = 'pt-BR' }: { locale?: SiteLocale } = {}) {
+export function Footer({ locale = 'pt-BR', homeHref = '' }: { locale?: SiteLocale; homeHref?: string } = {}) {
   const t = getTranslator(locale)
   const sitemap = [
-    { label: t("Trabalho", "Work"), href: '#projetos' },
-    { label: t("Práticas", "Capabilities"), href: '#atuacao' },
-    { label: t("Sobre", "About"), href: '#manifesto' },
-    { label: t("Produtos", "Products"), href: '#produtos' },
+    { label: t("Trabalho", "Work"), href: `${homeHref}#projetos` },
+    { label: t("Práticas", "Capabilities"), href: `${homeHref}#atuacao` },
+    { label: t("Sobre", "About"), href: `${homeHref}#manifesto` },
+    { label: t("Produtos", "Products"), href: `${homeHref}#produtos` },
     { label: t("Ideias", "Insights"), href: locale === 'en-US' ? '/en/thinking' : '/pt/thinking' },
-    { label: t("Contato", "Contact"), href: '#contato' },
+    { label: t("Contato", "Contact"), href: `${homeHref}#contato` },
   ]
   return (
     <footer aria-label={t("Rodapé", "Footer")} data-cursor-surface="dark" className="site-dark overflow-hidden bg-ink text-paper">
