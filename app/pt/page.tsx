@@ -1,3 +1,4 @@
+import { EkcCaseCard } from "@/components/work/ekc-case"
 import type { Metadata } from "next"
 import Link from "next/link"
 import { ArrowDownRight, ArrowUpRight } from "lucide-react"
@@ -157,10 +158,10 @@ export default function Home() {
         <div className="mx-auto max-w-[1600px] px-5 pb-12 pt-7 sm:px-8 lg:px-12">
           <div className="flex items-end justify-between gap-8">
             <p className="text-[11px] font-medium uppercase tracking-[0.12em] text-black/45">
-              Projetos selecionados / 01—04
+              Projetos selecionados / 01—05
             </p>
             <p className="hidden max-w-md text-right text-sm leading-6 text-black/45 sm:block">
-              Quatro projetos. Quatro provas diferentes do que a Ichthus consegue construir.
+              Cinco projetos. Cinco provas diferentes do que a Ichthus consegue construir.
             </p>
           </div>
         </div>
@@ -347,6 +348,7 @@ export default function Home() {
             </div>
           </article>
         </Link>
+        <EkcCaseCard locale="pt" />
       </section>
 
       <section className="bg-[#111] text-white">
