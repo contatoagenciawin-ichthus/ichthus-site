@@ -14,6 +14,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/guyana/hospitality", priority: 0.9, changeFrequency: "weekly" as const },
     { path: "/guyana/healthcare", priority: 0.9, changeFrequency: "weekly" as const },
 
+    { path: "/en/work/ekc", priority: 0.85, changeFrequency: "monthly" as const },
+    { path: "/pt/work/ekc", priority: 0.85, changeFrequency: "monthly" as const },
     { path: "/en/work/kone", priority: 0.85, changeFrequency: "monthly" as const },
     { path: "/pt/work/kone", priority: 0.85, changeFrequency: "monthly" as const },
     { path: "/en/work/innovclean", priority: 0.85, changeFrequency: "monthly" as const },

@@ -5,21 +5,21 @@ import { useEffect, useRef, useState } from 'react'
 import { getTranslator, type SiteLocale } from '@/lib/site-locale'
 
 
-export function Header({ locale = 'pt-BR' }: { locale?: SiteLocale } = {}) {
+export function Header({ locale = 'pt-BR', homeHref = '' }: { locale?: SiteLocale; homeHref?: string } = {}) {
   const t = getTranslator(locale)
   const headerLinks = [
-    { label: t("Trabalho", "Work"), href: '#projetos' },
-    { label: t("Práticas", "Capabilities"), href: '#atuacao' },
-    { label: t("Sobre", "About"), href: '#manifesto' },
+    { label: t("Trabalho", "Work"), href: `${homeHref}#projetos` },
+    { label: t("Práticas", "Capabilities"), href: `${homeHref}#atuacao` },
+    { label: t("Sobre", "About"), href: `${homeHref}#manifesto` },
   ]
   
   const menuLinks = [
-    { label: t("Trabalho", "Work"), href: '#projetos' },
-    { label: t("Práticas", "Capabilities"), href: '#atuacao' },
-    { label: t("Sobre", "About"), href: '#manifesto' },
-    { label: t("Produtos", "Products"), href: '#produtos' },
+    { label: t("Trabalho", "Work"), href: `${homeHref}#projetos` },
+    { label: t("Práticas", "Capabilities"), href: `${homeHref}#atuacao` },
+    { label: t("Sobre", "About"), href: `${homeHref}#manifesto` },
+    { label: t("Produtos", "Products"), href: `${homeHref}#produtos` },
     { label: t("Ideias", "Insights"), href: locale === 'en-US' ? '/en/thinking' : '/pt/thinking' },
-    { label: t("Contato", "Contact"), href: '#contato' },
+    { label: t("Contato", "Contact"), href: `${homeHref}#contato` },
   ]
   const [menuOpen, setMenuOpen] = useState(false)
   const reduceMotion = useReducedMotion()
@@ -74,7 +74,7 @@ export function Header({ locale = 'pt-BR' }: { locale?: SiteLocale } = {}) {
         className={`fixed inset-x-0 top-0 z-50 h-[72px] transition-[background-color,color] duration-300 ${darkSurface ? 'site-dark' : ''} ${headerTone}`}
       >
         <div className="site-shell site-grid h-full items-center">
-          <a href="#inicio" className="col-span-6 font-display text-[15px] font-semibold tracking-[0.02em] min-[769px]:col-span-3" aria-label={t("Ichthus — início", "Ichthus — home")}>
+          <a href={`${homeHref}#inicio`} className="col-span-6 font-display text-[15px] font-semibold tracking-[0.02em] min-[769px]:col-span-3" aria-label={t("Ichthus — início", "Ichthus — home")}>
             ICHTHUS
           </a>
 
@@ -87,7 +87,7 @@ export function Header({ locale = 'pt-BR' }: { locale?: SiteLocale } = {}) {
           </nav>
 
           <div className="col-span-6 flex items-center justify-end gap-5 min-[769px]:col-span-3">
-            <a href="#contato" className="site-link hidden items-center gap-1 font-mono text-[11px] uppercase tracking-[0.12em] min-[769px]:inline-flex">
+            <a href={`${homeHref}#contato`} className="site-link hidden items-center gap-1 font-mono text-[11px] uppercase tracking-[0.12em] min-[769px]:inline-flex">
               <span className="site-link-label">{t("Contato", "Contact")}</span>
               <span aria-hidden="true" className="site-link-arrow">↗</span>
             </a>

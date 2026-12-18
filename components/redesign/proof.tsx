@@ -20,7 +20,7 @@ export function Proof({ locale = 'pt-BR' }: { locale?: SiteLocale } = {}) {
     'Instituto Fontes': 'https://fontesinstituto.com.br/',
     'Pet Endoscopia': 'https://www.petendoscopia.com/',
     'Eduardo Brasil': 'https://eduardobrasil.fonsecabrasilserrao.com/',
-    'El Kadri & Cia': 'https://www.ekcadvogados.com.br/',
+    'El Kadri e Campos Advogados': 'https://www.ekcadvogados.com.br/',
     'Instituto BellaVida': 'https://institutobellavida.com.br/',
     'Summit JiuJitsu': 'https://summitjj.com/',
   }
@@ -32,7 +32,7 @@ export function Proof({ locale = 'pt-BR' }: { locale?: SiteLocale } = {}) {
     ['05', 'Instituto Fontes', t("Educação / impacto social", "Education / social impact"), t("Brasil", "Brazil")],
     ['06', 'Pet Endoscopia', t("Saúde veterinária", "Veterinary care"), t("Brasil", "Brazil")],
     ['07', 'Eduardo Brasil', t("Serviços profissionais", "Professional services"), t("Brasil", "Brazil")],
-    ['08', 'El Kadri & Cia', t("Jurídico / B2B", "Legal / B2B"), t("Brasil", "Brazil")],
+    ['08', 'El Kadri e Campos Advogados', t("Jurídico / B2B", "Legal / B2B"), t("Brasil", "Brazil")],
     ['09', 'Instituto BellaVida', t("Saúde", "Healthcare"), t("Brasil", "Brazil")],
     ['10', 'Summit JiuJitsu', t("Esportes / educação esportiva", "Sports / athletic training"), t("Estados Unidos", "United States")],
   ]
