@@ -668,7 +668,12 @@ body {
 .ichthus-redesign .site-btn-outline-dark { color: var(--ink); }
 .ichthus-redesign .site-btn-light { background: var(--paper); color: var(--ink); }
 .ichthus-redesign .site-btn-outline-light { color: var(--paper); }
-.ichthus-redesign .sticky-cta .site-btn { background: var(--red); color: var(--paper); }
+.ichthus-redesign .sticky-cta .sticky-cta-primary { background: var(--red); color: var(--paper); }
+.ichthus-redesign .whatsapp-btn,
+.ichthus-redesign .whatsapp-float { background: #25D366; color: #0b2e17; }
+@media (min-width: 769px) {
+  .ichthus-redesign .whatsapp-float { display: flex; }
+}
 
 .work-mosaic-track,
 .selected-work-track { scrollbar-width: none; }

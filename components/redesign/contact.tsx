@@ -1,5 +1,6 @@
 import { SplitText } from '@/components/redesign/ui/split-text'
 import { getTranslator, type SiteLocale } from '@/lib/site-locale'
+import { WHATSAPP_DISPLAY, whatsappHref } from '@/lib/whatsapp'
 
 export function Contact({ locale = 'pt-BR' }: { locale?: SiteLocale } = {}) {
   const t = getTranslator(locale)
@@ -17,6 +18,9 @@ export function Contact({ locale = 'pt-BR' }: { locale?: SiteLocale } = {}) {
         <div className="col-span-12 grid grid-cols-1 gap-10 border-t border-line pt-8 min-[769px]:col-span-9 min-[769px]:grid-cols-2 min-[769px]:gap-8">
           <a href="mailto:contato@ichthusmkt.com.br" className="site-link w-fit text-[20px] text-ink">
             <span className="site-link-label">contato@ichthusmkt.com.br</span>
+          </a>
+          <a href={whatsappHref(locale)} target="_blank" rel="noopener noreferrer" className="site-link w-fit text-[20px] text-ink">
+            <span className="site-link-label">WhatsApp {WHATSAPP_DISPLAY}</span>
           </a>
           <address className="not-italic font-mono text-[11px] uppercase leading-[1.9] tracking-[0.12em] text-graphite">
             <span className="block">{t("Base no Brasil", "Based in Brazil")}</span>
