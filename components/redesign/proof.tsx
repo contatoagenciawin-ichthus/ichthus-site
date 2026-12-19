@@ -1,6 +1,7 @@
 'use client'
 
 import { motion, useReducedMotion } from 'framer-motion'
+import { useState } from 'react'
 import { RevealOnScroll } from '@/components/redesign/ui/reveal-on-scroll'
 import { getTranslator, type SiteLocale } from '@/lib/site-locale'
 
@@ -37,6 +38,8 @@ export function Proof({ locale = 'pt-BR' }: { locale?: SiteLocale } = {}) {
     ['10', 'Summit JiuJitsu', t("Esportes / educação esportiva", "Sports / athletic training"), t("Estados Unidos", "United States")],
   ]
   const reduceMotion = useReducedMotion()
+  const [showAll, setShowAll] = useState(false)
+  const mobileVisible = 5
 
   return (
     <section id="resultados" aria-label={t("Resultados e relações", "Results and relationships")} data-cursor-surface="light" className="bg-paper-2 text-ink">
@@ -60,7 +63,7 @@ export function Proof({ locale = 'pt-BR' }: { locale?: SiteLocale } = {}) {
         </div>
       </div>
 
-      <div className="site-shell pb-[clamp(96px,12vw,160px)] pt-10">
+      <div className="site-shell pb-16 pt-8 md:pb-[clamp(96px,12vw,160px)] md:pt-10">
         <div className="mb-8 flex flex-col gap-4 md:mb-10 md:flex-row md:items-end md:justify-between">
           <h2 className="font-display text-[clamp(2.6rem,3vw,3rem)] font-semibold leading-tight tracking-[-0.03em]">{t("Relações que construímos.", "Relationships we have built.")}</h2>
           <RevealOnScroll className="max-w-[40ch] text-[14px] leading-[1.5] text-graphite">
@@ -69,8 +72,8 @@ export function Proof({ locale = 'pt-BR' }: { locale?: SiteLocale } = {}) {
         </div>
 
         <ol aria-label={t("Relações selecionadas", "Selected relationships")} className="m-0 list-none border-t border-line p-0">
-          {relationships.map(([number, client, sector, country]) => (
-            <li key={number} className="relationship-row grid min-h-14 grid-cols-[42px_minmax(0,1.5fr)_minmax(0,1fr)_auto] items-center gap-x-5 border-b border-line px-3 transition-colors duration-[420ms] hover:bg-paper focus-within:bg-paper">
+          {relationships.map(([number, client, sector, country], index) => (
+            <li key={number} className={`${!showAll && index >= mobileVisible ? 'max-md:hidden ' : ''}relationship-row grid min-h-14 grid-cols-[42px_minmax(0,1.5fr)_minmax(0,1fr)_auto] items-center gap-x-5 border-b border-line px-3 transition-colors duration-[420ms] hover:bg-paper focus-within:bg-paper`}>
               <span className="font-mono text-[11px] text-graphite">{number}</span>
               {portfolioLinks[client] ? (
                 <a href={portfolioLinks[client]} target="_blank" rel="noopener noreferrer" className="site-link font-sans text-[17px] leading-tight text-ink"><span className="site-link-label">{client}</span> <span aria-hidden="true">↗</span></a>
@@ -80,6 +83,11 @@ export function Proof({ locale = 'pt-BR' }: { locale?: SiteLocale } = {}) {
             </li>
           ))}
         </ol>
+        {!showAll && (
+          <button type="button" onClick={() => setShowAll(true)} className="site-btn site-btn-outline-dark mt-6 w-full md:hidden">
+            {t(`Ver todas as ${relationships.length} relações`, `See all ${relationships.length} relationships`)}
+          </button>
+        )}
       </div>
     </section>
   )

@@ -70,18 +70,19 @@ export function SelectedWork({ locale = 'pt-BR' }: { locale?: SiteLocale } = {})
     },
   ]
   return (
-    <section id="projetos" aria-labelledby="selected-work-title" data-cursor-surface="light" className="bg-paper py-[clamp(96px,12vw,180px)] text-ink">
-      <div className="site-shell site-grid mb-14 items-end md:mb-20">
+    <section id="projetos" aria-labelledby="selected-work-title" data-cursor-surface="light" className="bg-paper py-16 text-ink md:py-[clamp(96px,12vw,180px)]">
+      <div className="site-shell site-grid mb-8 items-end md:mb-20">
         <div className="col-span-12 md:col-span-9">
-          <p className="mb-8 font-mono text-[11px] uppercase tracking-[0.14em] text-graphite">{t("Projetos selecionados", "Selected work")}</p>
+          <p className="mb-5 font-mono text-[11px] uppercase tracking-[0.14em] text-graphite md:mb-8">{t("Projetos selecionados", "Selected work")}</p>
           <h2 id="selected-work-title" className="max-w-[15ch] font-display text-[clamp(2.6rem,4.2vw,3.6rem)] font-semibold leading-[1.02] tracking-[-0.035em]">
             <SplitText lines={[t("Estratégia aplicada", "Strategy applied"), t("a negócios reais.", "to real businesses.")]} />
           </h2>
         </div>
         <p className="col-span-12 mt-6 text-[16px] leading-[1.55] text-graphite md:col-span-3 md:mt-0">{t("Uma seleção de projetos que demonstra a diversidade dos nossos clientes, mercados e competências.", "A selection of projects reflecting the diversity of our clients, markets, and capabilities.")}</p>
+        <p className="col-span-12 mt-4 font-mono text-[11px] uppercase tracking-[0.12em] text-graphite md:hidden" aria-hidden="true">{t("Deslize para ver os 6 projetos →", "Swipe to see all 6 projects →")}</p>
       </div>
 
-      <div>
+      <div className="selected-work-track">
         {cases.map((project, index) => {
           const textFirst = index % 2 === 0
           const preserveImageDetail = project.number === '02'

@@ -11,6 +11,7 @@ import { Hero } from '@/components/redesign/hero'
 import { Manifesto } from '@/components/redesign/manifesto'
 import { Proof } from '@/components/redesign/proof'
 import { SelectedWork } from '@/components/redesign/selected-work'
+import { StickyCta } from '@/components/redesign/sticky-cta'
 
 import type { SiteLocale } from '@/lib/site-locale'
 
@@ -36,6 +37,7 @@ export function SiteHome({ locale }: { locale: SiteLocale }) {
         <Contact locale={locale} />
       </main>
       <Footer locale={locale} />
+      <StickyCta locale={locale} />
     </div>
   )
 }
