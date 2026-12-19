@@ -62,7 +62,7 @@ export function HairCaseMotion({ alt, note }: { alt: string; note: string }) {
     <div aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(90deg,rgba(17,12,10,.85),rgba(17,12,10,.4)_45%,transparent_90%),linear-gradient(0deg,rgba(17,12,10,.75),transparent_45%)]" />
     <div className="absolute inset-0 flex flex-col justify-center px-[6%]">
       <p className="mb-5 text-[10px] tracking-[0.18em]">AMERICANA · SÃO PAULO</p>
-      <p className={editorial.className + ' text-[clamp(2.4rem,5.1vw,6.5rem)] leading-[0.99] tracking-[-0.065em]'}>De Hilquias<br/><em className="text-[#dbc2a0]">Hair</em></p>
+      <p className={editorial.className + ' text-[clamp(2.4rem,5.1vw,6.5rem)] leading-[0.99] tracking-[-0.065em]'}>Hilquias<br/><em className="text-[#dbc2a0]">Hair</em></p>
       <p className="mt-7 max-w-[28ch] text-sm leading-relaxed">A arte do corte encontra um jeito próprio de cuidar de você.</p>
       <span className="mt-5 w-fit border border-white/50 px-4 py-3 text-[10px] uppercase tracking-widest">Conheça o salão ↗</span>
     </div>

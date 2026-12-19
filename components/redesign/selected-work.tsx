@@ -30,7 +30,7 @@ export function SelectedWork({ locale = 'pt-BR' }: { locale?: SiteLocale } = {})
     },
     {
       number: '05',
-      client: 'De Hilquias Hair',
+      client: 'Hilquias Hair',
       title: [t("Design em", "Design in"), t("movimento.", "motion.")],
       description: t("Uma experiência digital imersiva que traduz a estética e o posicionamento de um salão premium.", "An immersive digital experience translating the aesthetics and positioning of a premium hair salon."),
       tags: [t("DIREÇÃO DE ARTE", "ART DIRECTION"), 'UX/UI', t("DESENVOLVIMENTO WEB", "WEB DEVELOPMENT"), t("INTERAÇÃO", "INTERACTION")],
