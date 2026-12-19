@@ -635,3 +635,120 @@ body {
   .ichthus-redesign .editorial-sticky > div { gap: 24px; }
   .ichthus-redesign .editorial-sticky .border-t { margin-top: 16px; padding-top: 12px; }
 }
+
+@layer components {
+/* ── Buttons (real tap targets, used on mobile-first CTAs) ── */
+.site-btn {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  padding-inline: 1.25rem;
+  font-family: var(--font-inter), sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1;
+  transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease;
+}
+.site-btn:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.site-btn-dark { background: var(--ink); color: var(--paper); }
+.site-btn-outline-dark { border: 1px solid var(--ink); color: var(--ink); }
+.site-btn-light { background: var(--paper); color: var(--ink); }
+.site-btn-outline-light { border: 1px solid rgba(247,246,243,0.45); color: var(--paper); }
+@media (hover: hover) {
+  .site-btn-dark:hover { background: var(--red); }
+  .site-btn-light:hover { background: var(--sand); }
+  .site-btn-outline-dark:hover { background: var(--ink); color: var(--paper); }
+  .site-btn-outline-light:hover { border-color: var(--paper); }
+}
+}
+
+/* Colors live outside the layer so they beat `.ichthus-redesign a { color: inherit }`. */
+.ichthus-redesign .site-btn-dark { background: var(--ink); color: var(--paper); }
+.ichthus-redesign .site-btn-outline-dark { color: var(--ink); }
+.ichthus-redesign .site-btn-light { background: var(--paper); color: var(--ink); }
+.ichthus-redesign .site-btn-outline-light { color: var(--paper); }
+.ichthus-redesign .sticky-cta .site-btn { background: var(--red); color: var(--paper); }
+
+.work-mosaic-track,
+.selected-work-track { scrollbar-width: none; }
+.work-mosaic-track { position: relative; scroll-padding-inline: var(--site-margin); }
+.work-mosaic-track::-webkit-scrollbar,
+.selected-work-track::-webkit-scrollbar { display: none; }
+@media (hover: hover) {
+  .work-mosaic-tile img { transition: transform 600ms cubic-bezier(0.16, 1, 0.3, 1); }
+  .work-mosaic-tile:hover img { transform: scale(1.02); }
+}
+
+/* ── Mobile polish ── */
+@media (max-width: 768px) {
+  /* Legible small labels: nothing under 12px on phones. */
+  .ichthus-redesign .text-\[10px\],
+  .ichthus-redesign .text-\[11px\] { font-size: 12px; }
+
+  /* Text links become comfortable tap targets. */
+  .ichthus-redesign main .site-link {
+    min-height: 44px;
+    align-items: center;
+    font-size: 15px;
+    font-weight: 600;
+  }
+
+  .ichthus-redesign .editorial-sticky { padding-top: 112px; padding-bottom: 56px; }
+  .ichthus-redesign .editorial-heading { font-size: clamp(2.7rem, 12.5vw, 4rem); }
+
+  /* Selected work: swipeable cards instead of one screen and a half per case. */
+  .selected-work-track {
+    position: relative;
+    overflow-y: hidden;
+    scroll-padding-inline: var(--site-margin);
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-inline: var(--site-margin);
+    padding-bottom: 4px;
+  }
+  .selected-work-track > div {
+    flex: 0 0 86%;
+    scroll-snap-align: start;
+  }
+  .selected-case {
+    display: flex !important;
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+    min-height: 0 !important;
+    height: 100%;
+    border: 1px solid var(--line);
+    background: var(--paper);
+  }
+  .selected-case-image,
+  .selected-case-image-link {
+    min-height: 0 !important;
+  }
+  .selected-case-image-link {
+    height: auto !important;
+    aspect-ratio: 4 / 5;
+  }
+  .selected-case-copy {
+    padding: 20px 20px 24px !important;
+    align-items: flex-start !important;
+  }
+  .selected-case-copy p.mb-7 { margin-bottom: 12px; }
+  .selected-case-title {
+    font-size: 2rem !important;
+    margin-bottom: 12px !important;
+  }
+  .selected-case-copy .reveal-on-scroll-motion { margin-bottom: 12px; font-size: 15px; }
+  .selected-case-copy p.mb-8 { margin-bottom: 4px; }
+
+  /* Proof: no half-empty screen around the two numbers. */
+  .proof-statistics { min-height: 0 !important; padding-block: 40px 8px !important; }
+  .proof-statistics .min-h-36 { min-height: 0; padding-block: 16px; }
+
+  /* Sticky conversation CTA. */
+  .sticky-cta { display: flex; }
+}
+@media (min-width: 769px) {
+  .sticky-cta { display: none !important; }
+}
