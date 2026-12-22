@@ -137,22 +137,17 @@ export const topics: Topic[] = [
     title: "Luz: o rosto precisa aparecer bem",
     body: (
       <>
-        <div className="guide-illustrated-intro">
-          <div className="guide-prose">
         <p>A luz deve iluminar o seu rosto.</p>
-        <p>Sempre que possível, grave de frente para uma janela.</p>
-        <p>A luz natural costuma deixar a imagem mais bonita, leve e nítida.</p>
-        <p>Mas atenção: a janela deve estar na sua frente, não atrás.</p>
-        <p>Quando a luz vem de trás, o rosto escurece e a câmera tenta compensar. O resultado costuma ficar ruim.</p>
-
-          </div>
         <MediaBlock
 
           title="Luz de frente x luz contra"
           description="A luz deve estar à sua frente. Quando a janela fica atrás, o rosto escurece e a imagem perde qualidade."
           images={[{ src: "topico-luz", alt: "Comparativo de iluminação: janela na frente e janela atrás da pessoa" }]}
         />
-        </div>
+        <p>Sempre que possível, grave de frente para uma janela.</p>
+        <p>A luz natural costuma deixar a imagem mais bonita, leve e nítida.</p>
+        <p>Mas atenção: a janela deve estar na sua frente, não atrás.</p>
+        <p>Quando a luz vem de trás, o rosto escurece e a câmera tenta compensar. O resultado costuma ficar ruim.</p>
 
         <h4>Quando não houver boa luz natural</h4>
         <p>Use uma ring light ou bastão de LED.</p>
@@ -196,9 +191,13 @@ export const topics: Topic[] = [
     title: "Áudio: as pessoas toleram imagem simples, mas não toleram áudio ruim",
     body: (
       <>
-        <div className="guide-illustrated-intro">
-          <div className="guide-prose">
         <p>Áudio ruim derruba qualquer vídeo.</p>
+        <MediaBlock
+
+          title="Microfone certo para cada formato"
+          description="A lapela é prática para gravações individuais. O microfone de mão funciona bem quando combina com o estilo do vídeo."
+          images={[{ src: "topico-audio", alt: "Comparativo entre microfone de lapela e microfone de mão" }]}
+        />
         <p>A pessoa pode até aceitar uma imagem simples quando o conteúdo é bom.</p>
         <p>Mas, se ela precisa fazer esforço para entender o que você está dizendo, ela sai.</p>
         <p>Antes de gravar, escolha um ambiente silencioso.</p>
@@ -206,15 +205,6 @@ export const topics: Topic[] = [
         <p>Desligue televisão.</p>
         <p>Evite gravar perto de rua movimentada.</p>
         <p>Cuidado com ar-condicionado, ventilador, obra, vento, conversas ao fundo e ambientes com muito eco.</p>
-
-          </div>
-        <MediaBlock
-
-          title="Microfone certo para cada formato"
-          description="A lapela é prática para gravações individuais. O microfone de mão funciona bem quando combina com o estilo do vídeo."
-          images={[{ src: "topico-audio", alt: "Comparativo entre microfone de lapela e microfone de mão" }]}
-        />
-        </div>
 
         <h4>Microfone de lapela</h4>
         <p>É uma das melhores opções para quem grava sozinho.</p>
@@ -281,23 +271,18 @@ export const topics: Topic[] = [
     title: "Use tripé",
     body: (
       <>
-        <div className="guide-illustrated-intro">
-          <div className="guide-prose">
         <p>Evite gravar segurando o celular com a mão quando o vídeo for educativo, institucional ou explicativo.</p>
-        <p>Vídeo tremido passa sensação de improviso.</p>
-        <p>Use um tripé com boa altura e suporte firme para celular.</p>
-        <p>O ideal é que ele permita posicionar a câmera na altura dos olhos, sem depender de apoios improvisados.</p>
-        <p>Um bom tripé não precisa ser caro.</p>
-        <p>Mas precisa ser estável, ajustável e compatível com o seu celular.</p>
-
-          </div>
         <MediaBlock
 
           title="Celular estável e na altura dos olhos"
           description="O tripé ajuda a manter o enquadramento firme e evita a sensação de vídeo improvisado."
           images={[{ src: "topico-tripe", alt: "Celular no tripé posicionado na altura dos olhos" }]}
         />
-        </div>
+        <p>Vídeo tremido passa sensação de improviso.</p>
+        <p>Use um tripé com boa altura e suporte firme para celular.</p>
+        <p>O ideal é que ele permita posicionar a câmera na altura dos olhos, sem depender de apoios improvisados.</p>
+        <p>Um bom tripé não precisa ser caro.</p>
+        <p>Mas precisa ser estável, ajustável e compatível com o seu celular.</p>
 
         <h4>Kit básico recomendado</h4>
         <div className="guide-kit">
