@@ -1,200 +1,179 @@
 export const innovcleanContent = {
-  "pt": {
-    "seo": "InnovClean | Identidade visual e site em Londres | Ichthus Marketing",
-    "description": "Conheça a identidade visual e o site que a Ichthus criou para a InnovClean, da apresentação dos serviços à solicitação de orçamento em inglês britânico.",
-    "title": [
-      "Da marca ao",
-      "pedido de",
-      "orçamento"
+  pt: {
+    seo: 'InnovClean | Identidade visual e site em Londres | Ichthus Marketing',
+    description:
+      'Conheça a identidade visual e o site que a Ichthus criou para a InnovClean, da apresentação dos serviços à solicitação de orçamento em inglês britânico.',
+    title: ['Da marca ao', 'pedido de', 'orçamento.'],
+    location: 'Londres, Reino Unido',
+    sector: 'Limpeza comercial',
+    years: '2024–2026',
+    lede:
+      'A primeira versão do site da InnovClean abria com uma vista aérea de Londres. Na atualização, aproximamos a câmera. Agora, quem chega vê uma recepção, uma estação de trabalho e o cuidado com os ambientes ao longo do expediente.',
+    disciplines:
+      'Identidade visual, direção de arte, site institucional, conteúdo em inglês britânico e SEO técnico.',
+    filmLine: ['O escritório', 'em cena.'],
+    filmNote:
+      'Abertura do site: sequência de cerca de 12 segundos, com controle de pausa. Cenas ilustrativas; não retratam a equipe, os clientes ou as instalações da InnovClean.',
+    challenge: {
+      title: 'Quem contrata limpeza precisa reconhecer o próprio espaço na oferta.',
+      paragraphs: [
+        'A InnovClean é uma empresa familiar de limpeza comercial que atende Londres e arredores. Quem procura esse serviço para um escritório quer entender, logo de início, o que pode contratar e como a rotina do seu espaço será tratada.',
+        'A versão anterior do site situava a empresa na cidade, mas não mostrava os ambientes em que ela trabalha, e o contato se resumia a telefone, e-mail e WhatsApp. O desafio era aproximar a oferta da realidade de quem contrata e encurtar o caminho até o pedido de orçamento.',
+      ],
+    },
+    principles: [
+      {
+        title: 'Uma identidade do papel à tela.',
+        text: 'Em 2024 desenhamos a identidade da InnovClean: o nome ocupa dois campos de cor, e a geometria das letras gera os grafismos da papelaria e da sinalização. No site, o mesmo verde profundo sustenta a leitura e o verde-lima marca onde pedir um orçamento.',
+      },
+      {
+        title: 'O ambiente de trabalho em cena.',
+        text: 'A vista aérea deu lugar a uma sequência com uma equipe de limpeza, uma sala de reunião e uma recepção. A cidade continua no texto; as imagens mostram o tipo de espaço de que a empresa cuida.',
+      },
+      {
+        title: 'Do serviço ao pedido de orçamento.',
+        text: 'Oito serviços organizados em um catálogo visual, escrito em inglês britânico. Quem escolhe um serviço chega ao formulário com ele já selecionado e informa postcode, tipo de espaço e frequência.',
+      },
     ],
-    "location": "Londres, Reino Unido · Limpeza comercial · 2024–2026",
-    "lede": "A primeira versão do site da InnovClean abria com uma vista aérea de Londres. Na atualização, aproximamos a câmera. Agora, quem chega vê uma recepção, uma estação de trabalho e o cuidado com os ambientes ao longo do expediente.",
-    "hero": [
-      "hero.jpg",
-      "Abertura publicada em dezembro de 2026. Um quadro da sequência em vídeo."
-    ],
-    "intro": "A mudança de enquadramento resume uma decisão que orientou o projeto. Quem procura uma empresa de limpeza para um escritório precisa reconhecer o próprio espaço na oferta e entender o que pode contratar. Esse foi o ponto de partida para a evolução do site que a Ichthus criou para a InnovClean, empresa familiar que atende Londres e arredores.",
-    "disciplines": "Branding · Direção de arte · Desenvolvimento web",
-    "sections": [
-      {
-        "heading": "Uma identidade que acompanha a marca do papel à tela",
-        "body": [
-          "Em 2024, desenvolvemos a identidade visual da InnovClean. No logotipo, o nome ocupa dois campos de cor. A geometria das letras reaparece nos grafismos que identificam a marca em peças de papelaria e sinalização."
-        ],
-        "images": [
-          [
-            "brand-5.jpg",
-            "Construção do logotipo no manual de identidade de 2024."
-          ],
-          [
-            "brand-15.jpg",
-            "O desenho das letras dá origem a um padrão gráfico."
-          ],
-          [
-            "brand-16.jpg",
-            "Estudos de aplicação da identidade em materiais impressos, digitais e uniformes."
-          ]
-        ],
-        "after": "O manual combina The Seasons nos títulos e Glacial Indifference nos textos. Na revisão digital, preservamos o contraste entre títulos serifados e a leitura mais simples das descrições. Sobre o verde profundo da marca, o verde-lima passou a indicar onde pedir um orçamento."
-      },
-      {
-        "heading": "O que muda quando o escritório entra em cena",
-        "body": [
-          "Na página inicial anterior, Londres situava a empresa. Na nova abertura, três vídeos formam uma sequência de cerca de 12 segundos. A cidade continua no texto. As imagens mostram o tipo de ambiente em que a InnovClean trabalha."
-        ],
-        "images": [
-          [
-            "before.webp",
-            "Página inicial anterior, registrada em 16 de dezembro de 2026."
-          ],
-          [
-            "home.jpg",
-            "A nova abertura e a apresentação da empresa em homologação."
-          ]
-        ],
-        "after": ""
-      },
-      {
-        "heading": "Oito serviços, diferentes rotinas de trabalho",
-        "body": [
-          "Uma sala de reunião pode precisar de organização entre compromissos. Uma área com muitos computadores exige que o fornecedor entenda quais equipamentos há no local. Para quem contrata, as duas situações pedem conversas diferentes.",
-          "Reorganizamos os oito serviços em um catálogo visual e escrevemos o conteúdo em inglês britânico. O visitante pode comparar a limpeza diária de escritórios com o apoio de housekeeping, por exemplo, e combinar ambos em um plano. A seção de eletrônicos ganha um vídeo próprio de uma estação de trabalho e orienta o visitante a informar as particularidades do espaço."
-        ],
-        "images": [
-          [
-            "services.jpg",
-            "Trecho do catálogo em homologação. Imagens ilustrativas dos ambientes e serviços."
-          ]
-        ],
-        "after": ""
-      },
-      {
-        "heading": "Um pedido que começa na escolha do serviço",
-        "body": [
-          "Antes, a página de contato oferecia telefone, e-mail e WhatsApp. Mantivemos essas opções e acrescentamos um roteiro para quem prefere detalhar o pedido por escrito.",
-          "Ao escolher a limpeza de escritórios, por exemplo, o visitante encontra esse serviço já selecionado no formulário. Informa a região pelo postcode, o tipo de espaço e a frequência desejada. O site organiza as respostas em uma mensagem que o próprio visitante revisa e envia pelo aplicativo de e-mail."
-        ],
-        "images": [
-          [
-            "contact-before.webp",
-            "Contato na versão anterior."
-          ],
-          [
-            "contact.jpg",
-            "Página de contato em homologação, com os canais diretos e o pedido estruturado."
-          ]
-        ],
-        "after": ""
-      },
-      {
-        "heading": "A entrega de dezembro de 2026",
-        "body": [
-          "Publicamos a revisão das páginas inicial, institucional, de serviços e de contato em 17 de dezembro. A entrega incluiu testes de navegação, adaptação a diferentes telas e reprodução dos vídeos. Também identificamos a empresa, a área atendida e o catálogo de serviços em dados estruturados para que sistemas de busca possam interpretar essas informações.",
-          "O percurso pode ser conferido no próprio site. Escolha um serviço e veja como as informações acompanham o visitante até o pedido de orçamento."
-        ],
-        "images": [],
-        "after": ""
-      }
-    ],
-    "cta": "Conheça o site da InnovClean"
+    galleryTitle: 'Do serviço ao orçamento, em todas as telas.',
+    galleryLabels: 'Início / Empresa / Serviços / Contato',
+    identity: {
+      title: 'Uma marca desenhada para durar.',
+      text: 'O manual de 2024 combina The Seasons nos títulos e Glacial Indifference nos textos. Na revisão digital, preservamos o contraste entre títulos serifados e a leitura simples das descrições.',
+      captions: [
+        'Construção do logotipo no manual de identidade de 2024.',
+        'O desenho das letras dá origem a um padrão gráfico.',
+        'Estudos de aplicação em materiais impressos, digitais e uniformes.',
+      ],
+    },
+    comparison: {
+      title: 'Antes e depois.',
+      before: 'Antes',
+      after: 'Agora',
+      rows: [
+        {
+          label: 'Página inicial',
+          beforeAlt: 'Página inicial anterior, com vista aérea de Londres, registrada em 16 de dezembro de 2026.',
+          afterAlt: 'Nova página inicial da InnovClean em produção, com a cena de limpeza de escritório.',
+          note: 'A vista aérea de Londres deu lugar aos ambientes de trabalho.',
+        },
+        {
+          label: 'Contato',
+          beforeAlt: 'Página de contato anterior, com telefone, e-mail e WhatsApp.',
+          afterAlt: 'Nova página de contato, com os canais diretos e o pedido de orçamento estruturado.',
+          note: 'Os canais diretos continuam, agora ao lado de um pedido de orçamento guiado.',
+        },
+      ],
+    },
+    results: {
+      title: 'O que entrou no ar em 17 de dezembro.',
+      note: 'Revisão publicada em www.innovclean.co.uk, dezembro de 2026.',
+      stats: [
+        { value: '8', label: 'Serviços em catálogo', detail: 'Da limpeza diária de escritórios à sanitização, cada um com descrição própria e acesso direto ao orçamento.' },
+        { value: '12 s', label: 'De abertura em vídeo', detail: 'Três cenas em sequência, com pausa e respeito à preferência por menos movimento.' },
+        { value: '4', label: 'Páginas revisadas', detail: 'Início, empresa, serviços e contato, com dados estruturados da empresa, da área atendida e do catálogo.' },
+      ],
+    },
+    notes: {
+      summary: 'Notas sobre a entrega',
+      paragraphs: [
+        'As cenas em vídeo e as imagens dos serviços são ilustrativas. Não retratam a equipe, os clientes ou as instalações da InnovClean e serão substituídas por fotografia autorizada quando houver.',
+        'O pedido de orçamento organiza as respostas em uma mensagem que o próprio visitante revisa e envia pelo aplicativo de e-mail. O envio direto pelo site só será ativado depois da configuração do domínio de envio e da autorização do cliente.',
+        'Não publicamos depoimentos, certificações, prazos de atendimento ou cobertura por postcode que ainda não foram confirmados pela empresa.',
+      ],
+    },
+    cta: {
+      title: 'Sua empresa de serviços pode ser fácil de contratar.',
+      text: 'Identidade, sites e conteúdo para empresas de serviços, no Brasil e no exterior.',
+    },
+    visit: 'Ver o site no ar',
   },
-  "en": {
-    "seo": "InnovClean | Branding and website for a London cleaning company | Ichthus Marketing",
-    "description": "Explore the brand identity and website we designed for InnovClean, a London commercial cleaning company, from its service catalogue to the quote form.",
-    "title": [
-      "From brand",
-      "identity to a",
-      "cleaning quote"
+  en: {
+    seo: 'InnovClean | Branding and website for a London cleaning company | Ichthus Marketing',
+    description:
+      'Explore the brand identity and website we designed for InnovClean, a London commercial cleaning company, from its service catalogue to the quote form.',
+    title: ['From brand', 'identity to a', 'cleaning quote.'],
+    location: 'London, United Kingdom',
+    sector: 'Commercial cleaning',
+    years: '2024–2026',
+    lede:
+      'The original InnovClean homepage opened with an aerial view of London. For the new site, we moved in closer. Visitors now see a reception area, a workstation and the care that goes into keeping a workplace ready for the day.',
+    disciplines: 'Brand identity, art direction, corporate website, British English copy and technical SEO.',
+    filmLine: ['The workplace,', 'in view.'],
+    filmNote:
+      'Website opening: a sequence of around 12 seconds with a pause control. Illustrative scenes; they do not depict InnovClean’s staff, clients or premises.',
+    challenge: {
+      title: 'Anyone arranging cleaning needs to recognise their own premises in the offer.',
+      paragraphs: [
+        'InnovClean is a family-owned commercial cleaning company serving London and the surrounding area. Someone looking for office cleaning wants to understand, straight away, what they can book and how their workplace will be looked after.',
+        'The previous site placed the company in the city but did not show the spaces it works in, and contact came down to a phone number, email and WhatsApp. The brief was to bring the offer closer to the buyer’s reality and shorten the route to a quote.',
+      ],
+    },
+    principles: [
+      {
+        title: 'An identity for print and screen.',
+        text: 'We designed InnovClean’s identity in 2024: the wordmark sits across two blocks of colour, and the geometry of the lettering generates the patterns used on stationery and signage. On the website, the same deep green carries the reading and lime green marks where to ask for a quote.',
+      },
+      {
+        title: 'The workplace, in view.',
+        text: 'The aerial shot gave way to a sequence with a cleaning team, a meeting room and a reception. The copy still says where the company works; the imagery shows the kinds of spaces it looks after.',
+      },
+      {
+        title: 'From service to enquiry.',
+        text: 'Eight services organised into a visual catalogue written in British English. Choose a service and the form opens with it already selected, ready for postcode, type of premises and frequency.',
+      },
     ],
-    "location": "London, UK · Commercial cleaning · 2024–2026",
-    "lede": "The original InnovClean homepage opened with an aerial view of London. For the new site, we moved in closer. Visitors now see a reception area, a workstation and the care that goes into keeping a workplace ready for the day.",
-    "hero": [
-      "hero.jpg",
-      "A still from the opening film on the live homepage, December 2026."
-    ],
-    "intro": "That change in perspective shaped the brief. Someone arranging office cleaning needs to recognise their own premises in the services on offer and work out what to ask for. We used that starting point to revisit the website we had built for InnovClean, a family business serving London and the surrounding area.",
-    "disciplines": "Brand identity · Art direction · Web development",
-    "sections": [
-      {
-        "heading": "A visual identity for print and screen",
-        "body": [
-          "We designed InnovClean’s visual identity in 2024. The wordmark sits across two blocks of colour. The geometry of the lettering carries through to the patterns we designed for stationery and signage."
-        ],
-        "images": [
-          [
-            "brand-5.jpg",
-            "The design of the wordmark, from the 2024 brand guidelines."
-          ],
-          [
-            "brand-15.jpg",
-            "A graphic pattern drawn from the letterforms."
-          ],
-          [
-            "brand-16.jpg",
-            "Design studies for print, digital materials and workwear."
-          ]
-        ],
-        "after": "The guidelines pair The Seasons for headings with Glacial Indifference for body copy. We kept the contrast between expressive serif headlines and straightforward service descriptions on the website. Against the deep green background, lime green draws attention to the quote button."
-      },
-      {
-        "heading": "Bringing the workplace into view",
-        "body": [
-          "The London skyline used to establish where InnovClean worked. In the new opening sequence, three clips run for around 12 seconds. The copy still tells visitors where the company operates, leaving the film to show the kinds of spaces it looks after."
-        ],
-        "images": [
-          [
-            "before.webp",
-            "The previous homepage, captured on 16 December 2026."
-          ],
-          [
-            "home.jpg",
-            "The new opening sequence and company introduction on the staging site."
-          ]
-        ],
-        "after": ""
-      },
-      {
-        "heading": "Eight services for different working days",
-        "body": [
-          "A meeting room may need resetting between bookings. In an office full of computers, a contractor needs to know what equipment is on site. Each calls for a different conversation.",
-          "We organised the eight services into a visual catalogue and wrote the copy in British English. Visitors can compare daily office cleaning with housekeeping and see how the two might fit into a single plan. A short film of a workstation accompanies the section on electronics cleaning, where we invite visitors to describe any site-specific requirements."
-        ],
-        "images": [
-          [
-            "services.jpg",
-            "An extract from the service catalogue on the staging site. Imagery is illustrative."
-          ]
-        ],
-        "after": ""
-      },
-      {
-        "heading": "Carrying the choice through to the enquiry",
-        "body": [
-          "The original contact page offered a phone number, email and WhatsApp. We kept all three and added a guided enquiry for anyone who wants to set out their requirements in writing.",
-          "Choose office cleaning and the form opens with that service already selected. Visitors can add their postcode, the type of premises and how often they need a clean. The site turns their answers into an email they can review and send from their own email app."
-        ],
-        "images": [
-          [
-            "contact-before.webp",
-            "The original contact page."
-          ],
-          [
-            "contact.jpg",
-            "The revised contact page on the staging site, with direct contact options alongside the form."
-          ]
-        ],
-        "after": ""
-      },
-      {
-        "heading": "The December 2026 release",
-        "body": [
-          "On 17 December we published the revised Home, About, Services and Contact pages. We tested navigation, responsive layouts and video playback. We also added structured information about the business, its service area and its catalogue to help search engines interpret the site.",
-          "You can follow the journey on the live site. Choose a service and see how that choice carries through to the quote enquiry."
-        ],
-        "images": [],
-        "after": ""
-      }
-    ],
-    "cta": "Visit the InnovClean website"
-  }
+    galleryTitle: 'From service to quote, on every screen.',
+    galleryLabels: 'Home / About / Services / Contact',
+    identity: {
+      title: 'A brand designed to last.',
+      text: 'The 2024 guidelines pair The Seasons for headings with Glacial Indifference for body copy. In the digital revision we kept the contrast between serif headlines and straightforward service descriptions.',
+      captions: [
+        'The design of the wordmark, from the 2024 brand guidelines.',
+        'A graphic pattern drawn from the letterforms.',
+        'Design studies for print, digital materials and workwear.',
+      ],
+    },
+    comparison: {
+      title: 'Before and after.',
+      before: 'Before',
+      after: 'Now',
+      rows: [
+        {
+          label: 'Homepage',
+          beforeAlt: 'The previous homepage with an aerial view of London, captured on 16 December 2026.',
+          afterAlt: 'The new InnovClean homepage in production, opening on an office cleaning scene.',
+          note: 'The aerial view of London gave way to the workplaces themselves.',
+        },
+        {
+          label: 'Contact',
+          beforeAlt: 'The previous contact page with phone, email and WhatsApp.',
+          afterAlt: 'The new contact page, with direct channels alongside a guided quote request.',
+          note: 'The direct channels remain, now alongside a guided quote request.',
+        },
+      ],
+    },
+    results: {
+      title: 'What went live on 17 December.',
+      note: 'Revision published at www.innovclean.co.uk, December 2026.',
+      stats: [
+        { value: '8', label: 'Services in the catalogue', detail: 'From daily office cleaning to sanitisation, each with its own description and a direct route to a quote.' },
+        { value: '12 s', label: 'Opening film', detail: 'Three scenes in sequence, with a pause control and respect for reduced-motion preferences.' },
+        { value: '4', label: 'Pages revised', detail: 'Home, About, Services and Contact, with structured data for the business, its service area and its catalogue.' },
+      ],
+    },
+    notes: {
+      summary: 'Notes on the release',
+      paragraphs: [
+        'The film and the service imagery are illustrative. They do not depict InnovClean’s staff, clients or premises and will be replaced with authorised photography when available.',
+        'The quote request turns the visitor’s answers into an email they review and send from their own email app. Direct sending from the site will only be switched on once the sending domain is configured and the client has authorised it.',
+        'We did not publish reviews, certifications, response times or postcode coverage that the company has not yet confirmed.',
+      ],
+    },
+    cta: {
+      title: 'Your service business can be easy to hire.',
+      text: 'Brand identity, websites and content for service businesses in Brazil and abroad.',
+    },
+    visit: 'Visit the live site',
+  },
 } as const
