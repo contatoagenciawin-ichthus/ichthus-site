@@ -2,7 +2,17 @@
 
 import { useEffect, useRef, useState } from 'react'
 
-export function EkcFilm({ pauseLabel, playLabel }: { pauseLabel: string; playLabel: string }) {
+export function EkcFilm({
+  pauseLabel,
+  playLabel,
+  src = '/work/ekc/ekc-hero.mp4',
+  poster = '/work/ekc/ekc-hero-poster.webp',
+}: {
+  pauseLabel: string
+  playLabel: string
+  src?: string
+  poster?: string
+}) {
   const video = useRef<HTMLVideoElement>(null)
   const [playing, setPlaying] = useState(false)
 
@@ -30,8 +40,8 @@ export function EkcFilm({ pauseLabel, playLabel }: { pauseLabel: string; playLab
       <video
         ref={video}
         className="absolute inset-0 h-full w-full object-cover"
-        src="/work/ekc/ekc-hero.mp4"
-        poster="/work/ekc/ekc-hero-poster.webp"
+        src={src}
+        poster={poster}
         muted
         loop
         playsInline
